@@ -1,0 +1,3 @@
+[submodule "thirdparty/raylib-builds"]
+	path = thirdparty/raylib-builds
+	url = https://github.com/aceinetx/raylib-builds
